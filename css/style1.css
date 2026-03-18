@@ -1,0 +1,77 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: 1s;
+}
+.container{
+    background-image: url('../img/aaa.jpg');
+    background-size: cover;
+    padding: 15px 9%;
+    padding-bottom: 100px;
+}
+.container .heading{
+    text-align: center;
+    padding-bottom: 15px;
+    color: blanchedalmond;
+    text-shadow: 2px 5px 10px rgb(226, 255, 9);
+    font-size: 50px;
+}
+.container .box-container{
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+}
+.container .box-container .box{
+    width: 45%;
+    margin: 20px;
+    display: inline-block;
+    box-shadow: 2px 3px 10px whitesmoke;
+    border-radius: 10px;
+    background: linear-gradient(rgb(255, 255 , 255) , rgb(252 , 208 , 105));
+    text-align: center;
+    padding: 30px 20px;
+}
+.container .box-container .box img{
+    width: 40%;
+}
+.container .box-container .box h3{
+    color: #b87120;
+    font-size: 22px;
+    padding: 10px 0;
+}
+.container .box-container .box .btn{
+    margin-top: 10px;
+    display: inline-block;
+    background: #b87120;
+    color: aliceblue;
+    font-size: 17px;
+    border-radius: 5px;
+    padding: 9px 25px;
+    transition: 1s;
+}
+.container .box-container .box .btn:hover{
+    letter-spacing: 3px;
+}
+.container .box-container .box:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 3px 10px rgb(225, 184, 16);
+}
+#up{
+    padding: 15px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(rgb(255, 255 , 255) , rgb(252 , 208 , 105));
+    transition: 1s;
+    display: none;
+}
+#up{
+    transform: scale(1.2);
+}
